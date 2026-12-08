@@ -1,0 +1,27 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/
+
+# Python (tools/ and tests/)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Source images and drafts stay out (only the web-sized copies in assets/ are published)
+_sources/
+*.docx
+*.psd
+*.log
