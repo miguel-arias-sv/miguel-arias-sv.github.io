@@ -24,7 +24,7 @@ your system's light or dark theme and works on phones.
 
 | Folder | What it holds |
 | --- | --- |
-| [`assets/`](assets) | Styles, icon, the social preview card and the project pictures |
+| [`assets/`](assets) | Styles, maple-leaf icon, the social preview card, the project pictures and my photos (`assets/photos/`) |
 | [`files/`](files) | The resume (PDF) |
 | [`tests/`](tests) | The page checks: links and files exist, preview card, alt text, wording, no private data |
 | [`tools/`](tools) | `make_images.py`, which made the pictures from my other projects' own images (Pillow) |
