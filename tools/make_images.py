@@ -1,5 +1,7 @@
 """Make the web images for the portfolio page: photos, project thumbnails, maple leaf and social card.
 
+The icons (assets/favicon.svg, assets/apple-touch-icon.png) are traced from Miguel's drawing and are not made here.
+
 Usage (from the repository folder):  python -I tools/make_images.py
 Needs Pillow. Reads images from the sibling project folders in "Repository Ideas"
 (../toronto-311-equity or ../ontario-311-equity, ../rbc-model-r, ...), so it only runs on Miguel's
@@ -88,10 +90,7 @@ def leaf_svg():
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'
            f'<polygon points="{pts}" fill="#8d1216"/></svg>\n')
     (ROOT / "assets" / "maple-leaf.svg").write_text(svg, encoding="utf-8")
-    fav = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" '
-           f'fill="#8d1216"/><g transform="translate(9 9) scale(.46)"><polygon points="{pts}" fill="#fff"/></g></svg>\n')
-    (ROOT / "assets" / "favicon.svg").write_text(fav, encoding="utf-8")
-    print("wrote assets/maple-leaf.svg, assets/favicon.svg")
+    print("wrote assets/maple-leaf.svg")
 
 
 def draw_leaf(im, box, colour, alpha):
