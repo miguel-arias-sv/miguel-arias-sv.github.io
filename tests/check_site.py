@@ -98,7 +98,7 @@ def main():
 
     local = [s for s in p.links + p.srcs if not re.match(r"^(https?:|mailto:|#)", s)]
     for rel in sorted(set(local)):
-        check(f"local file {rel} exists", (ROOT / rel).is_file())
+        check(f"local file {rel} exists", (ROOT / rel.split("?")[0]).is_file())   # ?v=2 only renews caches
     for img in p.imgs:
         check(f"image {img.get('src')} has alt text", bool(img.get("alt", "").strip()))
     for url in REQUIRED_LINKS:
