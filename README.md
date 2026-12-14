@@ -20,7 +20,8 @@ The source of my one-page portfolio: who I am, the projects, my resume and how t
 
 One page of plain HTML and CSS ([`index.html`](index.html), [`assets/style.css`](assets/style.css)), with no
 framework, no build step, no web fonts, no trackers and no cookies: nothing is loaded from other sites. It follows
-your system's light or dark theme and works on phones.
+your system's light or dark theme, and a Theme button (Auto / Light / Dark, a few lines in
+[`assets/theme.js`](assets/theme.js)) lets you choose; the choice stays in your browser. It works on phones.
 
 | Folder | What it holds |
 | --- | --- |

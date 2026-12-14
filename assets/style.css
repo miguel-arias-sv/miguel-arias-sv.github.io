@@ -15,8 +15,13 @@
   --radius: 10px;
   --wrap: 1080px;
 }
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+/* Dark colours come from the system setting (Auto) or the Theme button (assets/theme.js).
+   The two blocks below must stay the same. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --accent: #f0948a;
     --rust: #e3a08d;
     --deep: #f0948a;
@@ -29,8 +34,22 @@
     --card: #231d1c;
     --shadow: none;
   }
-  .thumb img { filter: brightness(.92); }
+  :root:not([data-theme="light"]) .thumb img { filter: brightness(.92); }
 }
+:root[data-theme="dark"] {
+  --accent: #f0948a;
+  --rust: #e3a08d;
+  --deep: #f0948a;
+  --accent-soft: #3a1f1d;
+  --ink: #eee8e6;
+  --muted: #b4a9a6;
+  --line: #3a3130;
+  --paper: #161212;
+  --band: #1d1817;
+  --card: #231d1c;
+  --shadow: none;
+}
+:root[data-theme="dark"] .thumb img { filter: brightness(.92); }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 64px; }
@@ -71,6 +90,12 @@ section.wrap { padding: 56px 24px; }
 .nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
 .nav ul a { color: var(--muted); text-decoration: none; font-size: .95rem; }
 .nav ul a:hover { color: var(--accent); }
+.nav-end { display: flex; align-items: center; gap: 22px; }
+.theme-btn {
+  font: inherit; font-size: .88rem; color: var(--muted); background: transparent; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 6px; padding: 3px 10px; white-space: nowrap;
+}
+.theme-btn:hover { color: var(--accent); border-color: var(--accent); }
 
 /* hero: text beside a photo, with a faint maple leaf behind */
 .hero { padding-top: 72px; padding-bottom: 64px; display: grid; grid-template-columns: 1fr 300px; gap: 48px;
@@ -87,6 +112,10 @@ section.wrap { padding: 56px 24px; }
 }
 .hero-photo figcaption { font-size: .82rem; color: var(--muted); margin-top: 14px; }
 .eyebrow { color: var(--rust); font-weight: 600; letter-spacing: .02em; margin: 0 0 .75em; }
+.residency {
+  display: inline-block; margin: 0 0 1.1em; padding: 4px 12px; border-radius: 999px; font-size: .92rem;
+  font-weight: 600; color: var(--deep); background: var(--accent-soft); border: 1px solid var(--line);
+}
 .hero h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); max-width: 22ch; letter-spacing: -.01em; }
 .lead { font-size: 1.15rem; max-width: 44rem; color: var(--ink); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
