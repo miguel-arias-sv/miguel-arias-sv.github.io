@@ -29,6 +29,7 @@ REQUIRED_LINKS = [
     "https://miguel-arias-sv.github.io/rbc-model-r/",
     "https://miguel-arias-sv.github.io/micro-theory-lab/",
     "https://miguel-arias-sv.github.io/classification-lab/",
+    "https://miguel-arias-sv.github.io/econometrics-lab/",
     "https://github.com/miguel-arias-sv/BetterMarkItDown",
     "https://github.com/miguel-arias-sv/cappy-buddy-ai",
 ]
