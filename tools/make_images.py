@@ -176,6 +176,9 @@ def main():
         "rbc-model-r.webp": cover(Image.open(REPOS / "rbc-model-r" / "social-card.png"), THUMB),
         "micro-theory-lab.webp": cover(Image.open(REPOS / "micro-theory-lab" / "figures" /
                                                   "social-card.png"), THUMB),
+        # Trimmed a little: the card has rounded white corners.
+        "classification-lab.webp": cover(Image.open(REPOS / "classification-lab" / "figures" / "social-card.png")
+                                         .convert("RGB").crop((20, 11, 1180, 620)), THUMB),
         "bettermarkitdown.webp": cover(Image.open(REPOS / "BetterMarkItDown" / "assets" /
                                                   "banner.png").convert("RGB"), THUMB),
         "cappy-buddy.webp": contain(Image.open(REPOS / "cappy-buddy-ai" / "docs" / "moods.png")

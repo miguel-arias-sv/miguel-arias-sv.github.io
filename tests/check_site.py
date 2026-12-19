@@ -28,6 +28,7 @@ REQUIRED_LINKS = [
     "https://github.com/miguel-arias-sv/cchs-rx-income-gradient",
     "https://miguel-arias-sv.github.io/rbc-model-r/",
     "https://miguel-arias-sv.github.io/micro-theory-lab/",
+    "https://miguel-arias-sv.github.io/classification-lab/",
     "https://github.com/miguel-arias-sv/BetterMarkItDown",
     "https://github.com/miguel-arias-sv/cappy-buddy-ai",
 ]
