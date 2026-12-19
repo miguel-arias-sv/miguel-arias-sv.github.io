@@ -36,3 +36,5 @@ GitHub Pages publishes the `main` branch as it is.
 
 The code (HTML, CSS, Python) is under the [MIT License](LICENSE). The text, the resume and the pictures are
 © Miguel Arias Rodas; the project pictures come from each project's repository.
+The LinkedIn, GitHub, ORCID and Credly logos are trademarks of their owners and only mark the links to those sites; their
+shapes come from [Simple Icons](https://simpleicons.org/).

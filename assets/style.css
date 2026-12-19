@@ -5,6 +5,7 @@
   --rust: #ac4d36;
   --deep: #821119;
   --accent-soft: #f8ebe8;
+  --tile: #8d1216;
   --ink: #211a1a;
   --muted: #625856;
   --line: #e6dcd9;
@@ -26,6 +27,7 @@
     --rust: #e3a08d;
     --deep: #f0948a;
     --accent-soft: #3a1f1d;
+    --tile: #a62a2b;
     --ink: #eee8e6;
     --muted: #b4a9a6;
     --line: #3a3130;
@@ -41,6 +43,7 @@
   --rust: #e3a08d;
   --deep: #f0948a;
   --accent-soft: #3a1f1d;
+  --tile: #a62a2b;
   --ink: #eee8e6;
   --muted: #b4a9a6;
   --line: #3a3130;
@@ -120,12 +123,17 @@ section.wrap { padding: 56px 24px; }
 .lead { font-size: 1.15rem; max-width: 44rem; color: var(--ink); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
 .btn {
-  display: inline-block; padding: 10px 18px; border-radius: 8px; font-weight: 600; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 8px 18px; border-radius: 8px; font-weight: 600; text-decoration: none;
   border: 1.5px solid var(--accent); color: var(--accent); background: transparent;
 }
 .btn:hover { background: var(--accent-soft); }
 .btn.primary { background: var(--accent); color: var(--paper); }
 .btn.primary:hover { filter: brightness(1.08); background: var(--accent); }
+.icon { flex: none; fill: currentColor; }
+/* icon tile: always a white icon on a dark red tile (see the note on logos in index.html) */
+.tile { flex: none; padding: 6px; border-radius: 7px; background: var(--tile); fill: #fff; forced-color-adjust: none; }
+.contact .tile { padding: 9px; border-radius: 9px; }
+.contact .tile.wide { padding: 3px; }   /* Credly's logo is a word: it needs the full width */
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; list-style: none; padding: 0; margin: 0; }
 .facts li { border-left: 4px solid var(--accent); padding: 4px 0 4px 14px; color: var(--muted); font-size: .95rem; }
 .facts .num { display: block; font-size: 1.9rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
@@ -171,11 +179,12 @@ section.wrap { padding: 56px 24px; }
 .skills dd { margin: 0; }
 .contact { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .contact a {
-  display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius);
+  display: flex; align-items: center; gap: 14px; height: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--card); text-decoration: none; color: var(--ink); overflow-wrap: anywhere;
 }
 .contact a:hover { border-color: var(--accent); }
-.contact span { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
+.contact .what { min-width: 0; }
+.contact .label { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
 
 /* photo strip */
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin: 0; padding: 0; list-style: none; }
@@ -215,4 +224,5 @@ section.wrap { padding: 56px 24px; }
 @media print {
   .top, .actions, .thumb, .gallery, .hero::before { display: none; }
   .band { background: none; }
+  .tile { background: none; fill: #000; }
 }
