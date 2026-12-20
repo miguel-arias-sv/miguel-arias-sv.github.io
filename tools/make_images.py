@@ -181,6 +181,8 @@ def main():
                                          .convert("RGB").crop((20, 11, 1180, 620)), THUMB),
         "econometrics-lab.webp": cover(Image.open(REPOS / "econometrics-lab" / "figures" / "social-card.png")
                                        .convert("RGB").crop((20, 11, 1180, 620)), THUMB),
+        "bert-sentiment.webp": cover(Image.open(REPOS / "bert-sentiment" / "figures" / "social-card.png")
+                                     .convert("RGB").crop((20, 11, 1180, 620)), THUMB),
         "bettermarkitdown.webp": cover(Image.open(REPOS / "BetterMarkItDown" / "assets" /
                                                   "banner.png").convert("RGB"), THUMB),
         "cappy-buddy.webp": contain(Image.open(REPOS / "cappy-buddy-ai" / "docs" / "moods.png")
