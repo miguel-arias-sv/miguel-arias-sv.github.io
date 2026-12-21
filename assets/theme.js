@@ -1,39 +1,46 @@
-/* Theme button: Auto (follows the system setting), Light or Dark.
-   The choice is kept in this browser only (localStorage); nothing is sent anywhere. */
+/* The two buttons in the top bar. Nothing is sent anywhere.
+   Theme: dark by default; the choice is kept in this browser only (localStorage).
+   Language: a plain link to the same page in the other language; this script only keeps the reader's place. */
 (function () {
   var KEY = "theme";
-  var THEMES = ["auto", "light", "dark"];
-  var LABELS = { auto: "◐ Auto", light: "☀ Light", dark: "☾ Dark" };
-  var HELP = { auto: "Colours follow your system", light: "Light colours", dark: "Dark colours" };
-  var current = "auto";
-  try { current = localStorage.getItem(KEY) || "auto"; } catch (e) { /* storage blocked: stay on Auto */ }
-  if (THEMES.indexOf(current) < 0) current = "auto";
+  var root = document.documentElement;
+  var SAY = root.lang === "es"
+    ? { light: "Cambiar a modo claro", dark: "Cambiar a modo oscuro" }
+    : { light: "Switch to light mode", dark: "Switch to dark mode" };
+  var theme = "dark";
+  try { if (localStorage.getItem(KEY) === "light") theme = "light"; } catch (e) { /* storage blocked: stay dark */ }
 
   function apply() {
-    var root = document.documentElement;
-    if (current === "auto") root.removeAttribute("data-theme");
-    else root.setAttribute("data-theme", current);
+    root.setAttribute("data-theme", theme);
     var button = document.getElementById("theme-toggle");
     if (!button) return;
-    var next = THEMES[(THEMES.indexOf(current) + 1) % THEMES.length];
-    button.textContent = LABELS[current];
-    button.title = HELP[current] + ". Click for: " + HELP[next].toLowerCase() + ".";
-    button.setAttribute("aria-label", "Colour theme: " + HELP[current].toLowerCase() + ". Click for " + HELP[next].toLowerCase() + ".");
+    var say = SAY[theme === "dark" ? "light" : "dark"];
+    button.title = say;
+    button.setAttribute("aria-label", say);
   }
 
-  apply();
+  /* The section at the top of the screen; both languages use the same section ids. */
+  function currentSection() {
+    var id = "";
+    document.querySelectorAll("main section[id]").forEach(function (section) {
+      if (section.getBoundingClientRect().top <= 120) id = section.id;
+    });
+    return id;
+  }
+
+  apply();  /* runs in <head>, before the page is drawn: no flash of the other theme */
   document.addEventListener("DOMContentLoaded", function () {
     var button = document.getElementById("theme-toggle");
-    if (!button) return;
-    button.hidden = false;
-    apply();
-    button.addEventListener("click", function () {
-      current = THEMES[(THEMES.indexOf(current) + 1) % THEMES.length];
-      try {
-        if (current === "auto") localStorage.removeItem(KEY);
-        else localStorage.setItem(KEY, current);
-      } catch (e) { /* storage blocked: the choice lasts for this page only */ }
+    if (button) {
+      button.hidden = false;
       apply();
-    });
+      button.addEventListener("click", function () {
+        theme = theme === "dark" ? "light" : "dark";
+        try { localStorage.setItem(KEY, theme); } catch (e) { /* storage blocked: lasts for this page only */ }
+        apply();
+      });
+    }
+    var language = document.getElementById("lang-switch");
+    if (language) language.addEventListener("click", function () { language.hash = currentSection(); });
   });
 })();

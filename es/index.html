@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel Arias Rodas · Análisis de datos y políticas públicas</title>
+  <meta name="description" content="Profesional en datos y políticas públicas en Windsor, Ontario. Dirigió la Oficina de Inteligencia y Análisis de Datos del Ministerio de Agricultura y Ganadería de El Salvador; asistente de investigación de posgrado en la University of Windsor (2026); análisis abiertos con datos públicos de Canadá.">
+  <meta name="author" content="Miguel Arias Rodas">
+  <link rel="canonical" href="https://miguel-arias-sv.github.io/es/">
+  <link rel="alternate" hreflang="en" href="https://miguel-arias-sv.github.io/">
+  <link rel="alternate" hreflang="es" href="https://miguel-arias-sv.github.io/es/">
+  <link rel="alternate" hreflang="x-default" href="https://miguel-arias-sv.github.io/">
+  <link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#8d1216">
+
+  <!-- Social preview card (LinkedIn, X, Slack, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_SV">
+  <meta property="og:locale:alternate" content="en_CA">
+  <meta property="og:site_name" content="Miguel Arias Rodas">
+  <meta property="og:title" content="Miguel Arias Rodas · Análisis de datos y políticas públicas">
+  <meta property="og:description" content="Datos y políticas públicas en el sector público, software de investigación y enseñanza de IA y datos. Proyectos con datos públicos de Canadá, currículum y contacto.">
+  <meta property="og:url" content="https://miguel-arias-sv.github.io/es/">
+  <meta property="og:image" content="https://miguel-arias-sv.github.io/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Miguel Arias Rodas: análisis de datos y políticas públicas con datos públicos, software de investigación y enseñanza de IA y datos">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Miguel Arias Rodas · Análisis de datos y políticas públicas">
+  <meta name="twitter:description" content="Datos y políticas públicas en el sector público, software de investigación y enseñanza de IA y datos.">
+  <meta name="twitter:image" content="https://miguel-arias-sv.github.io/assets/social-card.png">
+
+  <script src="../assets/theme.js?v=2"></script>
+  <link rel="stylesheet" href="../assets/style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- Spanish twin of ../index.html: change both together (tests/check_site.py compares them). -->
+
+<!-- Icons, used below with <use>. The LinkedIn, GitHub, ORCID and Credly logos keep their original shape and are
+     shown only in white on a dark tile (black in print): their owners do not allow other colours. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 0 1 19 0zM2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16.4 12a4.4 4.4 0 1 1-8.8 0 4.4 4.4 0 0 1 8.8 0zM12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></symbol>
+  <symbol id="i-resume" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 1.5h8V7a1.5 1.5 0 0 0 1.5 1.5H20v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-17a2 2 0 0 1 2-2zm5 9v4.6l-1.8-1.8-1.4 1.4L12 18.9l4.2-4.2-1.4-1.4-1.8 1.8v-4.6zM15.5 1.9 19.6 7h-4.1z"/></symbol>
+  <symbol id="i-email" viewBox="0 0 24 24"><path d="M4.4 4h15.2a2.4 2.4 0 0 1 2.2 1.4L12 11.9 2.2 5.4A2.4 2.4 0 0 1 4.4 4zM2 7.3l10 6.6 10-6.6v10.3a2.4 2.4 0 0 1-2.4 2.4H4.4A2.4 2.4 0 0 1 2 17.6z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="i-orcid" viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></symbol>
+  <symbol id="i-credly" viewBox="0 0 24 24"><path d="M23.8 13.154a.299.299 0 0 0-.101-.024.407.407 0 0 0-.202.048c-.06.028-.092.08-.127.136-.087.128-.15.268-.226.4-.107.187-.246.351-.38.515-.135.156-.286.291-.424.44-.028.027-.072.043-.107.027-.028-.016-.036-.056-.032-.088.04-.38.075-.763.123-1.138.02-.172.043-.336.063-.512.028-.247.056-.487.087-.735l.234-1.824c.02-.128.032-.372-.135-.52a.446.446 0 0 0-.233-.116.46.46 0 0 0-.254.06c-.226.16-.297.504-.365.76-.142.603-.178 1.241-.471 1.804a1.772 1.772 0 0 1-.202.316.668.668 0 0 1-.186.18.332.332 0 0 1-.246.051.365.365 0 0 1-.238-.207.871.87 0 0 1-.063-.324 4.499 4.499 0 0 1 .24-1.585c.045-.132.089-.252.104-.383.028-.156.028-.38-.114-.516-.131-.128-.337-.18-.504-.128-.194.056-.31.244-.372.392-.198.463-.25.95-.317 1.446-.044.327-.127.64-.293.926a2.717 2.717 0 0 1-.603.72c-.118.087-.222.123-.328.107a.376.376 0 0 1-.278-.208.875.875 0 0 1-.095-.315 3.361 3.36 0 0 1-.036-.616c.004-.223 0-.44.044-.658.075-.39.678-1.937.808-2.345.135-.407.262-.823.353-1.246.08-.38.123-.767.11-1.15-.007-.277-.07-.576-.288-.736a.611.61 0 0 0-.603-.048.968.968 0 0 0-.455.428 2.53 2.53 0 0 0-.226.59 12.01 12.01 0 0 0-.266 1.29c-.071.429-.138.848-.206 1.268-.06.355-.206 1.614-.261 1.88-.06.272-.175.54-.301.787-.131.268-.258.536-.408.791a.694.694 0 0 1-.175.224c-.08.06-.182.088-.27.048-.102-.048-.146-.176-.166-.292-.075-.435-.012-.875.072-1.302.083-.431.44-2.4.519-2.851.099-.532.24-1.05.285-1.59.028-.388.09-.88-.202-1.187-.115-.136-.31-.16-.44-.136-.174.036-.31.176-.388.296-.1.128-.186.28-.258.467-.115.284-.186.615-.261.91l-.032.129c-.083.383-.143.77-.186 1.162a16.95 16.948 0 0 0-.06.632c-.008.1-.016.203-.027.307 0 .08.007.168-.028.244a.304.304 0 0 1-.052.068c-.08.072-.202.06-.31.056-.557-.016-1.045.3-1.35.755-.18.252-.281.542-.39.834-.01.048-.034.1-.054.152-.051.143-.13.327-.222.511a3.037 3.037 0 0 1-.317.46 3.285 3.285 0 0 1-.384.41 1.123 1.123 0 0 1-.515.26c-.174.04-.384-.043-.543-.203a.916.916 0 0 1-.206-.54c-.004-.055-.004-.115.028-.163.05-.068.146-.072.23-.076a1.623 1.623 0 0 0 1.375-1.015c.138-.34.178-.698.122-1.046a1.193 1.193 0 0 0-.19-.48.9.9 0 0 0-.396-.323c-.293-.14-.658-.127-1.01.004-.575.232-.951.74-1.134 1.562l-.02.088c-.114.487-.23 1-.582 1.354-.127.12-.261.163-.368.143-.044-.004-.08-.04-.103-.075-.096-.16.003-.532.15-1a4.1 4.1 0 0 0 .1-.366.925.925 0 0 0-.108-.495.783.783 0 0 0-.372-.324c-.143-.064-.31-.06-.468-.06h-.047c-.044 0-.103 0-.151-.012a.215.215 0 0 1-.147-.127.485.485 0 0 1 .016-.232c.004-.02.012-.048.016-.072a.368.368 0 0 0-.162-.412.509.509 0 0 0-.468-.036.768.768 0 0 0-.364.348.769.769 0 0 0-.103.48c.04.13.07.32.043.475-.055.28-.222.51-.384.74-.04.05-.072.106-.107.16a4.96 4.96 0 0 1-.706.825c-.372.335-.804.575-1.232.67-.745.165-1.506-.06-1.91-.734-.222-.38-.32-.827-.348-1.266a5.425 5.425 0 0 1 .424-2.516c.328-.76.816-1.52 1.715-1.614.353-.04.753.083.912.4.115.23.075.506 0 .75-.072.244-.175.49-.18.75-.003.26.124.54.37.616.238.072.495-.08.634-.29.138-.21.186-.46.245-.704a6.282 6.281 0 0 1 .662-1.634c.139-.236.297-.488.254-.76a.543.543 0 0 0-.373-.415.543.543 0 0 0-.535.144c-.134.148-.206.371-.387.43-.17.06-.35-.055-.507-.134-.6-.32-1.336-.312-1.963-.048-.634.25-1.146.735-1.526 1.294C.462 8.53.098 9.508.022 10.48c-.027.34-.031.695 0 1.038.036.46.1.854.214 1.206.139.423.317.79.547 1.094.266.34.587.6.94.747.372.148.784.22 1.192.208a3.172 3.172 0 0 0 1.177-.283 4.29 4.29 0 0 0 1.026-.68c.309-.26.594-.559.84-.89.162-.224.309-.46.44-.708a4.83 4.83 0 0 0 .178-.383c.044-.104.087-.215.202-.26.056-.043.15-.02.202.013.064.04.115.075.135.135.048.116.02.232-.004.332v.012c-.028.1-.055.203-.091.303-.14.424-.238.811-.16 1.195.045.207.128.387.25.527a.84.84 0 0 0 .504.264c.246.04.51-.028.725-.132.143-.068.278-.156.397-.26.06-.06.122-.12.174-.184.044-.06.087-.147.178-.143a.15.15 0 0 1 .107.064c.028.031.04.071.06.115.23.52.776.84 1.335.84h.07c.27 0 .556-.093.79-.22.27-.14.48-.348.7-.552.02-.016.045-.04.073-.044.035-.008.07.012.099.044a.26.26 0 0 1 .047.1c.135.34.46.6.824.66a1.1 1.1 0 0 0 .99-.356c.056-.06.104-.128.167-.176.064-.044.15-.076.222-.044.107.04.135.164.182.268.107.235.357.371.615.375.289 0 .554-.148.764-.34.195-.183.353-.399.516-.61a.328.328 0 0 1 .106-.096c.04-.024.096-.028.13 0 .033.024.045.06.06.091.163.4.587.652 1.01.648.417-.004.809-.224 1.103-.516.095-.092.194-.2.32-.21.14-.017.207.114.254.22.072.142.115.238.25.338.158.116.36.152.547.1.17-.04.34-.156.47-.316.072-.088.112-.204.19-.284.092-.087.132.028.136.1.016.116.016.236.008.352-.016.236-.052.471-.08.703-.011.068-.02.136-.063.188-.06.068-.166.08-.253.064a2.898 2.898 0 0 0-.321-.028l-.14-.016c-.201-.012-.4-.036-.61-.044h-.185c-.404 0-.733.048-1.03.16-.48.187-.852.57-1.003 1.018a1.305 1.305 0 0 0-.052.64c.04.203.13.403.282.587.265.315.68.515 1.149.543.408.02.852-.064 1.292-.26.848-.367 1.482-1.094 1.696-1.95 0-.02.01-.039.023-.043.298-.104.57-.248.813-.428.245-.187.467-.399.65-.643.09-.12.174-.243.253-.37.07-.125.13-.257.202-.38a.906.906 0 0 0 .13-.316.411.411 0 0 0-.05-.328.257.257 0 0 0-.135-.124m-13.68-1.63c.017-.071.045-.14.06-.206a1.9 1.9 0 0 1 .262-.504c.04-.048.08-.1.135-.136a.246.246 0 0 1 .186-.048c.107.02.183.128.202.236.032.18-.04.396-.114.555a1.097 1.097 0 0 1-.31.415c-.06.044-.114.088-.178.116-.028.008-.063.028-.115.028h-.016c-.055 0-.114-.028-.126-.088a.827.827 0 0 1 .015-.367m4.308-.184c-.004.072-.024.148-.028.223a4.91 4.91 0 0 0 0 .779c.012.152.047.3-.016.444a1.069 1.069 0 0 1-.567.643.555.555 0 0 1-.245.056c-.02 0-.04-.004-.06-.004-.12 0-.214-.092-.265-.18a.871.87 0 0 1-.1-.272 2.129 2.129 0 0 1 .072-1.122c.08-.22.202-.435.38-.594a.874.874 0 0 1 .563-.24.31.31 0 0 1 .206.064c.04.044.06.104.056.164a.05.05 0 0 1 .004.04m6.43 4.653c-.015.044-.06.104-.08.14-.042.08-.102.163-.161.235a2.562 2.562 0 0 1-.317.304c-.238.18-.503.311-.777.387a2.025 2.025 0 0 1-.487.072h-.04a.795.795 0 0 1-.515-.18.433.433 0 0 1-.158-.25.537.537 0 0 1 .047-.305.776.776 0 0 1 .38-.383c.326-.16.682-.176 1.019-.16.139.004.265.012.4.02.107.004.218.012.325.024.056 0 .115.004.17.012.044.004.092-.004.135.008.06.004.068.036.06.076"/></symbol>
+</svg>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Secciones">
+    <a class="brand" href="#">Miguel Arias Rodas</a>
+    <div class="nav-end">
+      <ul>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#education">Formación</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+      <div class="switches">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Cambiar entre modo claro y oscuro" hidden><svg class="sun" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg><svg class="moon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg></button>
+        <a id="lang-switch" class="lang-btn" href="../" hreflang="en" lang="en" title="Read this page in English"><svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg>English</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero wrap">
+  <div class="hero-text">
+  <p class="eyebrow">Windsor, Ontario · Análisis de datos y políticas públicas</p>
+  <p class="residency"><span aria-hidden="true">🍁</span> Residente permanente de Canadá</p>
+  <h1>Convierto datos públicos en evidencia que la gente puede comprobar y usar.</h1>
+  <p class="lead">
+    Dirigí la <strong>Oficina de Inteligencia y Análisis de Datos del Ministerio de Agricultura y Ganadería de El
+    Salvador</strong> (2023–2026) y el análisis de datos en la <strong>Oficina de Inteligencia Económica</strong> (2023).
+    En Canadá trabajé como <strong>asistente de investigación de posgrado en la University of Windsor</strong> (2026), y
+    publico análisis abiertos y reproducibles con datos públicos canadienses. También enseño IA, programación y datos a
+    principiantes.
+  </p>
+  <div class="actions">
+    <a class="btn primary" href="../files/Miguel-Arias-Rodas-Resume.pdf" download><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-resume"/></svg>Descargar currículum (PDF, en inglés)</a>
+    <a class="btn" href="https://www.linkedin.com/in/miguelgarias95/"><svg class="tile" width="28" height="28" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>LinkedIn</a>
+    <a class="btn" href="mailto:miguel.arias.data@gmail.com"><svg class="tile" width="28" height="28" aria-hidden="true" focusable="false"><use href="#i-email"/></svg>Escríbeme</a>
+  </div>
+  <ul class="facts" aria-label="En resumen">
+    <li><span class="num">6+</span><span>años en gobierno, investigación y docencia</span></li>
+    <li><span class="num">3</span><span>puestos de datos en el gobierno: agricultura, economía e inteligencia económica</span></li>
+    <li><span class="num">10</span><span>proyectos públicos con código abierto y documentación</span></li>
+  </ul>
+  </div>
+  <figure class="hero-photo">
+    <img src="../assets/photos/portrait.webp" width="720" height="900" alt="Miguel Arias Rodas hablando con un micrófono de diadema en un evento de tecnología">
+    <figcaption>En una charla en Innova Tech 2024, El Salvador</figcaption>
+  </figure>
+</section>
+
+<section id="projects" class="band">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <p class="intro">Cada uno explica el problema, para quién es y qué resultó. Todo el código es público, con pruebas
+      automáticas, así que cualquiera puede repetir los cálculos. Los proyectos están en inglés;
+      econometrics-lab también está en español.</p>
+
+    <h3 class="group">Datos públicos de Canadá</h3>
+    <div class="cards">
+      <article class="card">
+        <a class="thumb" href="https://miguel-arias-sv.github.io/toronto-311-equity/"><img src="../assets/img/toronto-311.webp" width="800" height="420" loading="lazy" alt="Mapa de los distritos de Toronto coloreado según los reportes al 311 sobre espacios públicos por habitante"></a>
+        <div class="body">
+          <h4>¿Quién le pide ayuda a la ciudad?</h4>
+          <dl>
+            <dt>Problema</dt><dd>Las cuadrillas municipales van a donde se originan los reportes al 311, la línea de servicios de la ciudad. ¿Todos los barrios de Toronto reportan sus problemas con la misma frecuencia?</dd>
+            <dt>Para</dt><dd>Quienes planifican los servicios municipales, las oficinas de distrito y los residentes.</dd>
+            <dt>Resultado</dt><dd>1.4 millones de solicitudes en 25 distritos: los reportes sobre espacios públicos van de 24 a 71 por cada 1,000 habitantes al año, y los distritos con más inmigrantes recientes reportan menos, con ingresos y vivienda similares.</dd>
+          </dl>
+          <p class="stack">Python · SQL (DuckDB) · Quarto · mapa interactivo · 24 pruebas en 3 sistemas operativos</p>
+          <p class="links"><a href="https://miguel-arias-sv.github.io/toronto-311-equity/">Sitio web interactivo</a><a href="https://github.com/miguel-arias-sv/toronto-311-equity">Código</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/miguel-arias-sv/cchs-rx-income-gradient"><img src="../assets/img/cchs-rx.webp" width="800" height="420" loading="lazy" alt="Gráfico de las brechas por ingreso entre quienes no compran sus medicamentos recetados por el costo, por quintil de ingreso"></a>
+        <div class="body">
+          <h4>¿Quién deja de comprar sus medicamentos por el costo?</h4>
+          <dl>
+            <dt>Problema</dt><dd>En Canadá, la cobertura pública de los medicamentos recetados fuera del hospital no llega a todas las personas. ¿Cómo cambia con el ingreso la probabilidad de no comprarlos por el costo?</dd>
+            <dt>Para</dt><dd>Analistas de políticas de salud y personas que investigan el tema.</dd>
+            <dt>Resultado</dt><dd>En la Encuesta de Salud en la Comunidad Canadiense de 2022 (39,724 participantes), la probabilidad de no comprarlos es unos 9 puntos porcentuales mayor entre los adultos del quintil de menor ingreso que entre los del quintil más alto, y la brecha persiste entre los adultos que dicen tener seguro de medicamentos.</dd>
+          </dl>
+          <p class="stack">Trabajo de investigación de posgrado (borrador) · Python · ponderadores de encuesta con 1,000 réplicas bootstrap</p>
+          <p class="links"><a href="https://github.com/miguel-arias-sv/cchs-rx-income-gradient">Artículo, código y resultados</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group">Software de investigación</h3>
+    <div class="cards">
+      <article class="card">
+        <a class="thumb" href="https://github.com/christiantrudeau/coincidence-Shapley-serial"><img src="../assets/img/shapley-serial.webp" width="800" height="420" loading="lazy" alt="Cifras principales del paquete de replicación: 78,480 problemas reproducidos con exactitud, 56 de 56 afirmaciones comprobadas de nuevo, 213,840 variantes en una prueba de robustez"></a>
+        <div class="body">
+          <h4>Paquete de replicación de un artículo sobre reparto de costos</h4>
+          <dl>
+            <dt>Problema</dt><dd>Verificar el estudio numérico de un artículo de Sreoshi Banerjee y el Prof. Christian Trudeau (University of Windsor) que compara dos reglas para repartir costos en problemas de colas y de programación de tareas.</dd>
+            <dt>Para</dt><dd>Autores, evaluadores y lectores del artículo.</dd>
+            <dt>Resultado</dt><dd>Todos los resultados del artículo reproducidos desde cero (78,480 problemas simulados, coincidencia exacta); 56 de 56 afirmaciones numéricas comprobadas de nuevo; una prueba de robustez con 213,840 variantes encontró una nueva condición en la que ambas reglas coinciden. Figuro como autor del paquete.</dd>
+          </dl>
+          <p class="stack">Mi trabajo como asistente de investigación de posgrado · Python · pruebas e integración continua en 3 sistemas operativos · Colab · DOI</p>
+          <p class="links"><a href="https://github.com/christiantrudeau/coincidence-Shapley-serial">Código y cuaderno</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://miguel-arias-sv.github.io/rbc-model-r/"><img src="../assets/img/rbc-model-r.webp" width="800" height="420" loading="lazy" alt="Funciones de impulso-respuesta de un modelo de ciclos económicos reales ante un choque tecnológico"></a>
+        <div class="body">
+          <h4>Un modelo de ciclos económicos reales, resuelto paso a paso en R</h4>
+          <dl>
+            <dt>Problema</dt><dd>Los modelos macroeconómicos suelen resolverse dentro de una caja negra (MATLAB y Dynare).</dd>
+            <dt>Para</dt><dd>Estudiantes y docentes de macroeconomía.</dd>
+            <dt>Resultado</dt><dd>El modelo resuelto en R base, sin paquetes, y confirmado con un segundo método hasta 15 dígitos y con librerías de R y Python; una página con controles deslizantes lo vuelve a resolver en vivo en el navegador.</dd>
+          </dl>
+          <p class="stack">De mis cursos de posgrado en Economía · R · Python · Quarto · Colab</p>
+          <p class="links"><a href="https://miguel-arias-sv.github.io/rbc-model-r/">Sitio web</a><a href="https://github.com/miguel-arias-sv/rbc-model-r">Código</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://miguel-arias-sv.github.io/micro-theory-lab/"><img src="../assets/img/micro-theory-lab.webp" width="800" height="420" loading="lazy" alt="Curva de indiferencia tangente a una recta de presupuesto, de una lección interactiva"></a>
+        <div class="body">
+          <h4>micro-theory-lab</h4>
+          <dl>
+            <dt>Problema</dt><dd>La teoría microeconómica de posgrado es difícil de visualizar solo con ecuaciones.</dd>
+            <dt>Para</dt><dd>Estudiantes y docentes.</dd>
+            <dt>Resultado</dt><dd>Trece lecciones cortas con gráficos vivos que puedes arrastrar, teoremas comprobados con números en más de 170 pruebas automáticas, un PDF para imprimir y cuadernos de Colab.</dd>
+          </dl>
+          <p class="stack">Python · Shiny para Python (funciona en el navegador) · Quarto</p>
+          <p class="links"><a href="https://miguel-arias-sv.github.io/micro-theory-lab/">Sitio web</a><a href="https://github.com/miguel-arias-sv/micro-theory-lab">Código</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://miguel-arias-sv.github.io/econometrics-lab/es/"><img src="../assets/img/econometrics-lab.webp" width="800" height="420" loading="lazy" alt="Caricatura de Miguel junto a una nube de salarios con una recta y una bomba de gasolina, con el título en inglés Econometrics you can move"></a>
+        <div class="body">
+          <h4>econometrics-lab: econometría que puedes mover</h4>
+          <dl>
+            <dt>Problema</dt><dd>Los cursos de econometría enseñan muchos métodos, pero no siempre cuándo falla cada uno ni cómo se conectan entre sí.</dd>
+            <dt>Para</dt><dd>Estudiantes de economía y sus docentes.</dd>
+            <dt>Resultado</dt><dd>Dieciséis lecciones cortas, desde una regresión simple hasta modelos de volatilidad, con datos abiertos de Canadá sobre 12,701 salarios, la gasolina y el dólar. Los empleos con sindicato se asocian con salarios 6.9% más altos en promedio, pero 17.7% más altos cerca de la parte baja de la escala salarial y 12.2% más bajos cerca de la parte alta.</dd>
+          </dl>
+          <p class="stack">Python (statsmodels) · R · JavaScript · Quarto · Colab · 227 pruebas en 3 sistemas operativos</p>
+          <p class="links"><a href="https://miguel-arias-sv.github.io/econometrics-lab/es/">Sitio web</a><a href="https://github.com/miguel-arias-sv/econometrics-lab">Código</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://miguel-arias-sv.github.io/classification-lab/"><img src="../assets/img/classification-lab.webp" width="800" height="420" loading="lazy" alt="Caricatura de Miguel bajo un paraguas rojo entre la lluvia y la nieve, con el título en inglés Rain or snow?"></a>
+        <div class="body">
+          <h4>classification-lab: ¿lluvia o nieve?</h4>
+          <dl>
+            <dt>Problema</dt><dd>Los algoritmos de clasificación suelen enseñarse como cajas negras, y un buen puntaje puede esconder una mala evaluación.</dd>
+            <dt>Para</dt><dd>Personas que empiezan con machine learning y sus docentes.</dd>
+            <dt>Resultado</dt><dd>Ocho lecciones cortas en las que siete algoritmos responden una sola pregunta con 2,815 horas de datos meteorológicos abiertos de Canadá. Una regla de una línea acierta el 91% de las veces, y un modelo que solo conoce la fecha cae del 90% al 57% cuando se evalúa con inviernos nuevos.</dd>
+          </dl>
+          <p class="stack">Python (scikit-learn) · JavaScript · Quarto · Colab · 115 pruebas en 3 sistemas operativos</p>
+          <p class="links"><a href="https://miguel-arias-sv.github.io/classification-lab/">Sitio web</a><a href="https://github.com/miguel-arias-sv/classification-lab">Código</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://miguel-arias-sv.github.io/bert-sentiment/"><img src="../assets/img/bert-sentiment.webp" width="800" height="420" loading="lazy" alt="Caricatura de Miguel entre comentarios negativos y positivos, con el título en inglés What are students telling us?"></a>
+        <div class="body">
+          <h4>bert-sentiment: ¿qué nos dicen los estudiantes?</h4>
+          <dl>
+            <dt>Problema</dt><dd>Las universidades reúnen miles de comentarios de estudiantes que nadie tiene tiempo de leer, y un lector automático puede interpretarlos mal.</dd>
+            <dt>Para</dt><dd>Personas que trabajan con encuestas en español o inglés, y estudiantes de análisis de texto.</dd>
+            <dt>Resultado</dt><dd>Siete lecciones cortas comparan tres modelos, desde contar palabras hasta BERT, con comentarios abiertos de Perú y Canadá. BERT gana por un punto y medio en español y apenas empata en inglés, y puede leer “I have no complaints” (“no tengo quejas”) como una queja. La última lección explora temas con BERTopic.</dd>
+          </dl>
+          <p class="stack">Python (scikit-learn, PyTorch, BERTopic) · JavaScript · Quarto · Colab · 93 pruebas en 3 sistemas operativos</p>
+          <p class="links"><a href="https://miguel-arias-sv.github.io/bert-sentiment/">Sitio web</a><a href="https://github.com/miguel-arias-sv/bert-sentiment">Código</a></p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group">Herramientas</h3>
+    <div class="cards">
+      <article class="card">
+        <a class="thumb" href="https://github.com/miguel-arias-sv/BetterMarkItDown"><img src="../assets/img/bettermarkitdown.webp" width="800" height="420" loading="lazy" alt="Imagen de portada de BetterMarkItDown"></a>
+        <div class="body">
+          <h4>BetterMarkItDown</h4>
+          <dl>
+            <dt>Problema</dt><dd>Los libros de texto escaneados y los artículos llenos de gráficos quedan fuera del alcance de las herramientas de estudio con IA: los convertidores comunes descartan las imágenes.</dd>
+            <dt>Para</dt><dd>Estudiantes y docentes que estudian con IA.</dd>
+            <dt>Resultado</dt><dd>Convierte esos PDF a Markdown con un modelo de visión (Gemini, o un modelo pequeño en tu propia computadora) en las páginas sin texto utilizable. Instalador para Windows y pruebas automáticas.</dd>
+          </dl>
+          <p class="stack">Python · modelos de visión · código abierto</p>
+          <p class="links"><a href="https://github.com/miguel-arias-sv/BetterMarkItDown">Código y descarga</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/miguel-arias-sv/cappy-buddy-ai"><img src="../assets/img/cappy-buddy.webp" width="800" height="420" loading="lazy" alt="Capibara en píxeles con sus distintos estados de ánimo: dormida, trabajando, llamándote, feliz, preocupada"></a>
+        <div class="body">
+          <h4>Cappy Buddy</h4>
+          <dl>
+            <dt>Problema</dt><dd>Las tareas largas de los agentes de IA muchas veces no dan señales de avance, y a veces los avisos nunca llegan.</dd>
+            <dt>Para</dt><dd>Personas que programan con agentes de IA.</dd>
+            <dt>Resultado</dt><dd>Una pequeña capibara de escritorio para Windows y macOS que siempre muestra qué está haciendo cada agente y cuándo te necesita. Solo lee archivos locales y no se conecta a nada.</dd>
+          </dl>
+          <p class="stack">Rust · aplicación de escritorio</p>
+          <p class="links"><a href="https://github.com/miguel-arias-sv/cappy-buddy-ai">Código</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <h2>Experiencia</h2>
+  <ol class="timeline">
+    <li>
+      <p class="when">Oct 2026 – Dic 2026</p>
+      <h3>Asistente de investigación de posgrado del Prof. Christian Trudeau</h3>
+      <p class="org">University of Windsor, Departamento de Economía · Windsor, Ontario</p>
+      <p>Verifiqué el estudio numérico y el código en Python de un artículo sobre reparto de costos; construí y
+        publiqué su paquete de replicación (pruebas, integración continua, cuaderno de Colab).</p>
+    </li>
+    <li>
+      <p class="when">Ene 2026 – Oct 2026</p>
+      <h3>Consultor de datos</h3>
+      <p class="org">COATL S.A. de C.V. · El Salvador</p>
+      <p>Asesoré sobre flujos automatizados, desde la recolección de datos hasta su almacenamiento, para agentes de IA, y sobre soluciones de datos en la nube.</p>
+    </li>
+    <li>
+      <p class="when">Mar 2024 – presente</p>
+      <h3>Docente de econometría, analítica de datos e IA aplicada</h3>
+      <p class="org">Academia Kodigo · Universidad Dr. José Matías Delgado · UCA · El Salvador</p>
+      <p>Enseño a principiantes SQL, R y Python, y fundamentos de econometría y machine learning en Google Colab; diseñé
+        un curso completo de analítica de datos.</p>
+    </li>
+    <li>
+      <p class="when">Dic 2023 – Jun 2026</p>
+      <h3>Director de la Oficina de Inteligencia y Análisis de Datos</h3>
+      <p class="org">Ministerio de Agricultura y Ganadería · El Salvador</p>
+      <p>Lideré la integración de IA, los flujos de trabajo en Google Cloud Platform y los reportes ejecutivos de datos;
+        diseñé protocolos de gobernanza de datos y lineamientos de uso responsable de IA; brindé asesoría técnica en la
+        negociación de un tratado de libre comercio.</p>
+    </li>
+    <li>
+      <p class="when">Ene 2023 – Dic 2023</p>
+      <h3>Jefe de Análisis de Datos</h3>
+      <p class="org">Oficina de Inteligencia Económica, Casa Presidencial · El Salvador</p>
+      <p>Lideré el desarrollo de tableros estratégicos y flujos de inteligencia de negocios; elaboré informes ejecutivos y
+        análisis de sectores clave de la economía, incluida la educación.</p>
+    </li>
+    <li>
+      <p class="when">Jun 2022 – Dic 2022</p>
+      <h3>Especialista en datos y analista de políticas</h3>
+      <p class="org">Ministerio de Economía · El Salvador</p>
+      <p>Análisis macroeconómico, informes de comercio, tableros y herramientas de inteligencia de negocios.</p>
+    </li>
+    <li>
+      <p class="when">Oct 2018 – Jun 2022</p>
+      <h3>Asistente de investigación y analista de datos</h3>
+      <p class="org">Phoenix Zones Initiative · Beca de investigación Fulbright de EE. UU. (Dr. Michael P. Anastario) · Political Apologies Project (Consejo Europeo de Investigación)</p>
+      <p>Trabajo de campo de encuestas con muestreo dirigido por participantes, limpieza y análisis de datos, revisiones de
+        literatura, métricas y tableros.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="at-work" class="band">
+  <div class="wrap">
+    <h2>En el trabajo</h2>
+    <ul class="gallery">
+      <li><figure>
+        <img src="../assets/photos/agri-talk.webp" width="720" height="900" loading="lazy" alt="Miguel presentando una diapositiva sobre índices satelitales de vegetación y alertas climáticas automáticas">
+        <figcaption>Presentando datos satelitales para la agricultura en Innova Tech 2024</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="../assets/photos/field-drones.webp" width="720" height="900" loading="lazy" alt="Miguel con el control de un dron junto a un maizal, con un dron en el cielo">
+        <figcaption>En el campo, con drones sobre un maizal</figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="../assets/photos/teaching.webp" width="720" height="900" loading="lazy" alt="Miguel señalando código proyectado en una pantalla en un laboratorio de cómputo universitario">
+        <figcaption>Enseñando análisis de datos con código a estudiantes universitarios</figcaption>
+      </figure></li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap grid2">
+    <div>
+      <h2>Formación académica</h2>
+      <ul class="plain">
+        <li><strong>Estudios de posgrado en Economía</strong><br><span class="muted">University of Windsor, Canadá · Sep 2026 – presente</span></li>
+        <li><strong>Maestría en Ciencia de Datos y Analítica de Negocios</strong><br><span class="muted">UMECIT, Panamá, con Immune Technology Institute, España · 2024 – 2026</span></li>
+        <li><strong>Licenciatura en Economía</strong><br><span class="muted">Universidad Centroamericana José Simeón Cañas (UCA), El Salvador · 2014 – 2019</span></li>
+        <li><strong>Intercambio Erasmus+</strong><br><span class="muted">Vilnius Gediminas Technical University, Lituania · 2017</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Certificaciones</h2>
+      <ul class="plain">
+        <li><strong>Google Cloud Certified – Associate Cloud Engineer</strong><br><span class="muted">Sep 2026</span></li>
+        <li><strong>Google Cloud Certified – Cloud Digital Leader</strong><br><span class="muted">Dic 2024</span></li>
+      </ul>
+      <p><a href="https://www.credly.com/users/miguel-geovanny-arias-rodas/badges">Verificar en Credly</a></p>
+      <h2 class="mt">Publicaciones</h2>
+      <ul class="plain small">
+        <li>Anastario, M., Arias Rodas, M., et al. (2020). Genitourinary systems entangled with shifting environments in a Salvadoran subsistence farming community. <em>Medical Anthropology Quarterly</em>. <a href="https://doi.org/10.1111/maq.12616">doi:10.1111/maq.12616</a></li>
+        <li>Arias Rodas, M., et al. (2020). Diagnostic assignment according to the ICD-10 among psychologists in a Salvadoran hospital. <em>Alerta</em>. <a href="https://doi.org/10.5377/alerta.v3i1.8148">doi:10.5377/alerta.v3i1.8148</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="band">
+  <div class="wrap">
+  <h2>Habilidades</h2>
+  <dl class="skills">
+    <dt>Programación</dt><dd>Python (pandas, statsmodels, scikit-learn), R (tidyverse, Shiny), SQL, JavaScript</dd>
+    <dt>Datos y nube</dt><dd>Google Cloud Platform, Power BI, Tableau, Looker, Git y GitHub, GitHub Actions, n8n</dd>
+    <dt>Métodos</dt><dd>Regresión y diagnósticos, datos de panel, series de tiempo, logit y probit, datos de encuestas y ponderadores, investigación reproducible</dd>
+    <dt>Idiomas</dt><dd>Inglés y español (bilingüe); italiano y portugués (conversacional); francés y mandarín (básico)</dd>
+  </dl>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p class="intro">Abierto a conversar sobre puestos de análisis de datos, investigación y políticas públicas en Ontario, y
+      a charlas informativas.</p>
+    <ul class="contact">
+      <li><a href="mailto:miguel.arias.data@gmail.com"><svg class="tile" width="42" height="42" aria-hidden="true" focusable="false"><use href="#i-email"/></svg><span class="what"><span class="label">Correo</span>miguel.arias.data@gmail.com</span></a></li>
+      <li><a href="https://www.linkedin.com/in/miguelgarias95/"><svg class="tile" width="42" height="42" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg><span class="what"><span class="label">LinkedIn</span>linkedin.com/in/miguelgarias95</span></a></li>
+      <li><a href="https://github.com/miguel-arias-sv"><svg class="tile" width="42" height="42" aria-hidden="true" focusable="false"><use href="#i-github"/></svg><span class="what"><span class="label">GitHub</span>github.com/miguel-arias-sv</span></a></li>
+      <li><a href="https://orcid.org/0000-0001-5346-0770"><svg class="tile" width="42" height="42" aria-hidden="true" focusable="false"><use href="#i-orcid"/></svg><span class="what"><span class="label">ORCID</span>0000-0001-5346-0770</span></a></li>
+      <li><a href="https://www.credly.com/users/miguel-geovanny-arias-rodas/badges"><svg class="tile wide" width="42" height="42" aria-hidden="true" focusable="false"><use href="#i-credly"/></svg><span class="what"><span class="label">Credly</span>Insignias de certificación</span></a></li>
+      <li><a href="../files/Miguel-Arias-Rodas-Resume.pdf" download><svg class="tile" width="42" height="42" aria-hidden="true" focusable="false"><use href="#i-resume"/></svg><span class="what"><span class="label">Currículum</span>PDF en inglés, 2 páginas</span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span><span class="leaf" aria-hidden="true"></span>Hecho por <a href="https://miguel-arias-sv.github.io/es/"><strong>Miguel Arias Rodas</strong></a></span>
+    <span class="foot-more">Windsor, Ontario · HTML y CSS simples, sin rastreadores ni cookies ·
+      <a href="https://github.com/miguel-arias-sv/miguel-arias-sv.github.io">Código fuente</a></span>
+  </div>
+</footer>
+</body>
+</html>
